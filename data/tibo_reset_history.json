@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-11-30",
+  "scraped_at_utc": "2026-12-01",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 174,
+  "total": 176,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1398,6 +1398,22 @@
       "status": "confirmed",
       "text": "Banked reset is online",
       "url": "https://x.com/thsottiaux/status/2125853628250599730"
+    },
+    {
+      "id": "2127630384460668973",
+      "at": "2026-12-01T05:06:27.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+      "url": "https://x.com/thsottiaux/status/2127630384460668973"
+    },
+    {
+      "id": "2127647342405054646",
+      "at": "2026-12-01T06:13:50.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646"
     }
   ]
 }
