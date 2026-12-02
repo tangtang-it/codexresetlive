@@ -110,5 +110,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (Banked reset is online)",
     "source": "reset_radar_api"
+  },
+  "manual-926e01d5-920a-4905-8a59-94dfd0eeebe3": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.)",
+    "source": "reset_radar_api"
   }
 }
