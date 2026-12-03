@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-02",
+  "scraped_at_utc": "2026-12-03",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 179,
+  "total": 180,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1385,16 +1385,16 @@
     },
     {
       "id": "2125784147889393806",
-      "at": "2026-11-26T02:50:10.000Z",
-      "type": "regular",
-      "status": "confirmed",
-      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
+      "at": "2026-11-26T02:50:10.673Z",
+      "type": "banked",
+      "status": "announced",
+      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users.We’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
       "url": "https://x.com/thsottiaux/status/2125784147889393806"
     },
     {
       "id": "2125853628250599730",
-      "at": "2026-11-26T07:26:16.000Z",
-      "type": "regular",
+      "at": "2026-11-26T07:26:16.082Z",
+      "type": "banked",
       "status": "confirmed",
       "text": "Banked reset is online",
       "url": "https://x.com/thsottiaux/status/2125853628250599730"
@@ -1438,6 +1438,14 @@
       "status": "confirmed",
       "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
       "url": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    {
+      "id": "2128395632465576043",
+      "at": "2026-12-03T07:47:17.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043"
     }
   ]
 }

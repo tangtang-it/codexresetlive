@@ -117,5 +117,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.)",
     "source": "reset_radar_api"
+  },
+  "manual-d50067c8-e455-4398-85d4-eba8a73a8a71": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (Global reset propagating.)",
+    "source": "reset_radar_api"
   }
 }
