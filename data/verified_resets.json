@@ -131,5 +131,12 @@
     "confidence": 1.0,
     "reason": "Auto-verified via OpenTheRank data-last probe (2026-12-03T07:47:17.115Z)",
     "source": "sidecar_probe"
+  },
+  "tibo-2131494304573215049": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4)",
+    "source": "reset_radar_api"
   }
 }
