@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-12",
+  "scraped_at_utc": "2026-12-13",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 187,
+  "total": 188,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1502,6 +1502,14 @@
       "status": "confirmed",
       "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.",
       "url": "https://x.com/thsottiaux/status/2131814510151516209"
+    },
+    {
+      "id": "2131850404975788448",
+      "at": "2026-12-12T20:35:19.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+      "url": "https://x.com/thsottiaux/status/2131850404975788448"
     }
   ]
 }
