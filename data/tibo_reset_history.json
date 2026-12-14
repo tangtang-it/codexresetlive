@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-13",
+  "scraped_at_utc": "2026-12-14",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 188,
+  "total": 191,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1510,6 +1510,30 @@
       "status": "confirmed",
       "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
       "url": "https://x.com/thsottiaux/status/2131850404975788448"
+    },
+    {
+      "id": "2132177882277662828",
+      "at": "2026-12-13T18:16:35.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "url": "https://x.com/thsottiaux/status/2132177882277662828"
+    },
+    {
+      "id": "2132228353155649680",
+      "at": "2026-12-13T21:37:08.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@aryanshipsstuff yw",
+      "url": "https://x.com/thsottiaux/status/2132228353155649680"
+    },
+    {
+      "id": "2132228983186162023",
+      "at": "2026-12-13T21:39:39.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
+      "url": "https://x.com/thsottiaux/status/2132228983186162023"
     }
   ]
 }
