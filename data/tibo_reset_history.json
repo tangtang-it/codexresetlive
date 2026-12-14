@@ -5,7 +5,7 @@
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 191,
+  "total": 192,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1534,6 +1534,14 @@
       "status": "confirmed",
       "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
       "url": "https://x.com/thsottiaux/status/2132228983186162023"
+    },
+    {
+      "id": "2132375249044042232",
+      "at": "2026-12-14T07:20:51.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "In a perfect balance of purpose and play, people are doing a lot more science &amp; math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
+      "url": "https://x.com/thsottiaux/status/2132375249044042232"
     }
   ]
 }
