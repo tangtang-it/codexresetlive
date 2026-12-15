@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-14",
+  "scraped_at_utc": "2026-12-15",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 192,
+  "total": 196,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1542,6 +1542,38 @@
       "status": "confirmed",
       "text": "In a perfect balance of purpose and play, people are doing a lot more science &amp; math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
       "url": "https://x.com/thsottiaux/status/2132375249044042232"
+    },
+    {
+      "id": "2132541970656772548",
+      "at": "2026-12-14T18:23:21.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "The team wants another round of feedback on Daybreak. Do you use the plugin or the models? What could be better?",
+      "url": "https://x.com/thsottiaux/status/2132541970656772548"
+    },
+    {
+      "id": "2132548537225527550",
+      "at": "2026-12-14T18:49:26.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@Bluethenics Instant is unlimited",
+      "url": "https://x.com/thsottiaux/status/2132548537225527550"
+    },
+    {
+      "id": "2132577982787289382",
+      "at": "2026-12-14T20:46:27.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "RT @OpenAI: You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, b…",
+      "url": "https://x.com/thsottiaux/status/2132577982787289382"
+    },
+    {
+      "id": "2132596901283504283",
+      "at": "2026-12-14T22:01:37.000Z",
+      "type": "release",
+      "status": "confirmed",
+      "text": "@signulll Fixed today with chat &amp; work merging",
+      "url": "https://x.com/thsottiaux/status/2132596901283504283"
     }
   ]
 }
