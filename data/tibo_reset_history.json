@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-15",
+  "scraped_at_utc": "2026-12-16",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 196,
+  "total": 197,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1574,6 +1574,14 @@
       "status": "confirmed",
       "text": "@signulll Fixed today with chat &amp; work merging",
       "url": "https://x.com/thsottiaux/status/2132596901283504283"
+    },
+    {
+      "id": "2133034930909409477",
+      "at": "2026-12-16T03:02:12.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@Nonsolay Plot twist would be that top left is also a model",
+      "url": "https://x.com/thsottiaux/status/2133034930909409477"
     }
   ]
 }
