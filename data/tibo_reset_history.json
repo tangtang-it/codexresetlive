@@ -5,7 +5,7 @@
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 197,
+  "total": 198,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1582,6 +1582,14 @@
       "status": "confirmed",
       "text": "@Nonsolay Plot twist would be that top left is also a model",
       "url": "https://x.com/thsottiaux/status/2133034930909409477"
+    },
+    {
+      "id": "2133468245072163001",
+      "at": "2026-12-17T07:44:02.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@ajambrosino @brianchew @simonbs Ship it",
+      "url": "https://x.com/thsottiaux/status/2133468245072163001"
     }
   ]
 }
