@@ -145,5 +145,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq)",
     "source": "reset_radar_api"
+  },
+  "approved-tibo-2134413765903069224": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (Back to 100%. What will you do this weekend?)",
+    "source": "reset_radar_api"
   }
 }
