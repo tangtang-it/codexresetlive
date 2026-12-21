@@ -5,7 +5,7 @@
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 201,
+  "total": 202,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1614,6 +1614,14 @@
       "status": "confirmed",
       "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
       "url": "https://x.com/thsottiaux/status/2134162240869916889"
+    },
+    {
+      "id": "2134916389551132815",
+      "at": "2026-12-21T07:38:26.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+      "url": "https://x.com/thsottiaux/status/2134916389551132815"
     }
   ]
 }
