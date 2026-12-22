@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-21",
+  "scraped_at_utc": "2026-12-22",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 202,
+  "total": 203,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1622,6 +1622,14 @@
       "status": "confirmed",
       "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
       "url": "https://x.com/thsottiaux/status/2134916389551132815"
+    },
+    {
+      "id": "2135116346262430156",
+      "at": "2026-12-21T20:53:00.000Z",
+      "type": "release",
+      "status": "confirmed",
+      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
+      "url": "https://x.com/thsottiaux/status/2135116346262430156"
     }
   ]
 }
