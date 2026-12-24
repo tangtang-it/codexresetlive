@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-23",
+  "scraped_at_utc": "2026-12-24",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 203,
+  "total": 204,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1630,6 +1630,14 @@
       "status": "confirmed",
       "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
       "url": "https://x.com/thsottiaux/status/2135116346262430156"
+    },
+    {
+      "id": "2135894450614550969",
+      "at": "2026-12-24T00:24:54.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969"
     }
   ]
 }
