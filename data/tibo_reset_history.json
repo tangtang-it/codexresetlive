@@ -5,7 +5,7 @@
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 204,
+  "total": 205,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1638,6 +1638,14 @@
       "status": "confirmed",
       "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
       "url": "https://x.com/thsottiaux/status/2135894450614550969"
+    },
+    {
+      "id": "2136547424890200433",
+      "at": "2026-12-25T19:39:35.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433"
     }
   ]
 }
