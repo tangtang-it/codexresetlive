@@ -159,5 +159,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.)",
     "source": "reset_radar_api"
+  },
+  "manual-a85eadec-e5a9-4621-9d44-44be4f3b1505": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (Give it 15 mins, should be all set)",
+    "source": "reset_radar_api"
   }
 }
