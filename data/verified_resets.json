@@ -152,5 +152,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (Back to 100%. What will you do this weekend?)",
     "source": "reset_radar_api"
+  },
+  "approved-tibo-2136595292728484104": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.)",
+    "source": "reset_radar_api"
   }
 }

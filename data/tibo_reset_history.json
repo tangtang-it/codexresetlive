@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2026-12-25",
+  "scraped_at_utc": "2026-12-26",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 205,
+  "total": 206,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1646,6 +1646,14 @@
       "status": "confirmed",
       "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
       "url": "https://x.com/thsottiaux/status/2136547424890200433"
+    },
+    {
+      "id": "2136595292728484104",
+      "at": "2026-12-25T22:49:48.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104"
     }
   ]
 }
