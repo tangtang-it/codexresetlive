@@ -180,5 +180,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.)",
     "source": "reset_radar_api"
+  },
+  "manual-5d5d3bd9-626d-45b0-ae8d-009bc28a9e70": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (A global reset has been detected.)",
+    "source": "reset_radar_api"
   }
 }
