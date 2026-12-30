@@ -5,7 +5,7 @@
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 213,
+  "total": 214,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1710,6 +1710,14 @@
       "status": "confirmed",
       "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
       "url": "https://x.com/thsottiaux/status/2138187410047631381"
+    },
+    {
+      "id": "2138391202001297668",
+      "at": "2026-12-30T21:46:06.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@Economist9527 @ChatGPT @OpenAI @OpenAIDevs Really stunning. Sad you can't ride the bikes.",
+      "url": "https://x.com/thsottiaux/status/2138391202001297668"
     }
   ]
 }
