@@ -187,5 +187,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (A global reset has been detected.)",
     "source": "reset_radar_api"
+  },
+  "manual-c13306b7-1ea4-4363-86c0-d2ba47e9bd83": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.)",
+    "source": "reset_radar_api"
   }
 }

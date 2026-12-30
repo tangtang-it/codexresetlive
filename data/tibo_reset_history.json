@@ -5,7 +5,7 @@
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 210,
+  "total": 213,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1686,6 +1686,30 @@
       "status": "confirmed",
       "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
       "url": "https://x.com/thsottiaux/status/2137718503365054966"
+    },
+    {
+      "id": "2138086935554113935",
+      "at": "2026-12-30T01:37:03.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935"
+    },
+    {
+      "id": "2138184585750180332",
+      "at": "2026-12-30T08:05:05.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
+      "url": "https://x.com/thsottiaux/status/2138184585750180332"
+    },
+    {
+      "id": "2138187410047631381",
+      "at": "2026-12-30T08:16:18.000Z",
+      "type": "release",
+      "status": "confirmed",
+      "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+      "url": "https://x.com/thsottiaux/status/2138187410047631381"
     }
   ]
 }
