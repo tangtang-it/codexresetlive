@@ -5,7 +5,7 @@
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 216,
+  "total": 217,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1734,6 +1734,14 @@
       "status": "confirmed",
       "text": "@Cowsep Tomorrow = Reset",
       "url": "https://x.com/thsottiaux/status/2138509638547222619"
+    },
+    {
+      "id": "2138705110570336332",
+      "at": "2026-12-31T18:33:28.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
     }
   ]
 }
