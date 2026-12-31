@@ -194,5 +194,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.)",
     "source": "reset_radar_api"
+  },
+  "tibo-2138509638547222619": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (@Cowsep Tomorrow = Reset)",
+    "source": "reset_radar_api"
   }
 }
