@@ -201,5 +201,12 @@
     "confidence": 1.0,
     "reason": "Verified quota reset event (@Cowsep Tomorrow = Reset)",
     "source": "reset_radar_api"
+  },
+  "approved-tibo-2138805081932001443": {
+    "category": "confirmed_reset",
+    "is_reset": true,
+    "confidence": 1.0,
+    "reason": "Verified quota reset event (Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.)",
+    "source": "reset_radar_api"
   }
 }
