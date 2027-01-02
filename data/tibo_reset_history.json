@@ -1,11 +1,11 @@
 {
   "source": "https://willcodexquotareset.com/ + https://opentherank.com/",
-  "scraped_at_utc": "2027-01-01",
+  "scraped_at_utc": "2027-01-02",
   "author": {
     "name": "Thibault \"Tibo\" Sottiaux",
     "handle": "@thsottiaux"
   },
-  "total": 220,
+  "total": 221,
   "records": [
     {
       "id": "1968163721034994139",
@@ -1766,6 +1766,14 @@
       "status": "confirmed",
       "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
       "url": "https://x.com/thsottiaux/status/2139094921131041121"
+    },
+    {
+      "id": "2139179427842183326",
+      "at": "2027-01-02T01:58:14.000Z",
+      "type": "regular",
+      "status": "confirmed",
+      "text": "@mattyp Is that a Google model you're inhaling?",
+      "url": "https://x.com/thsottiaux/status/2139179427842183326"
     }
   ]
 }
